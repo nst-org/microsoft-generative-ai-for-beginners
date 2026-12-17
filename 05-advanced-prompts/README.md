@@ -48,6 +48,12 @@ You may or may not get the desired outcome. You will get your questions generate
 - **Big topic**, you don't know if it's going to be about countries, capitals, rivers and so on.
 - **Format**, what if you wanted the questions to be formatted in a certain way?
 
+Let's make the prompt more specific:
+
+> Generate 10 multiple-choice questions about the capitals of Asian countries. Give four options for each question and include an answer key at the end.
+
+This prompt narrows down the topic and specifies how the questions and answers should be formatted.
+
 As you can see, there's a lot to consider when creating prompts.
 
 So far, we've seen a simple prompt example, but generative AI is capable of much more to help people in a variety of roles and industries. Let's explore some basic techniques next.
