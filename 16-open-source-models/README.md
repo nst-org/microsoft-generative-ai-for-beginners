@@ -32,6 +32,13 @@ For this lesson, we will refer to the models as "open models" going forward as t
 
 **Cost** - The cost per token for using and deploying these models is lower than that of proprietary models. When building Generative AI applications, looking at performance vs price when working with these models on your use case should be done.
 
+> **Note:** The price and model-quality charts below represent
+> historical snapshots from the time this lesson was written.
+> Model availability, pricing, and benchmark results change
+> frequently. Therefore, these figures should not be treated
+> as current comparisons. Check the latest provider pricing
+> and benchmark results before selecting a model.
+
 ![Model Cost](./images/model-price.png?WT.mc_id=academic-105485-koreyst)
 Source: Artificial Analysis
 
@@ -77,3 +84,4 @@ The best part about open models is that you can get started working with them pr
 ## Learning does not stop here, continue the Journey
 
 After completing this lesson, check out our [Generative AI Learning collection](https://aka.ms/genai-collection?WT.mc_id=academic-105485-koreyst) to continue leveling up your Generative AI knowledge!
+
