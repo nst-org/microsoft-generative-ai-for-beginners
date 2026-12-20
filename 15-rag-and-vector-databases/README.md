@@ -116,6 +116,14 @@ def split_text(text, max_length, min_length):
     return chunks
 ```
 
+Here is a quick example (`min_length` and `max_length` are character counts, not word counts; a chunk splits once its length is strictly between them):
+
+```python
+sample = "RAG lets an LLM answer questions using your own notes and documents."
+print(split_text(sample, max_length=35, min_length=15))
+# ['RAG lets an LLM answer', 'questions using your', 'own notes and documents.']
+```
+
 Once chunked, we can then embed our text using different embedding models. Some models you can use include: word2vec, ada-002 by OpenAI, Azure Computer Vision and many more. Selecting a model to use will depend on the languages you're using, the type of content encoded (text/images/audio), the size of input it can encode and length of the embedding output.
 
 An example of embedded text using OpenAI's `text-embedding-ada-002` model is:
