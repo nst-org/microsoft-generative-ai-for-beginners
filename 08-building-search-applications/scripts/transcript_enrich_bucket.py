@@ -1,6 +1,6 @@
-""" This script generates a master csv file from the transcript files."""
+"""This script generates a master JSON file from transcript files."""
 
-# from the transcript files, generate a master csv file
+# From the transcript files, generate a master JSON file
 # from the transcript folder read all the .json files then load the associated .vtt file
 
 from datetime import datetime, timedelta
