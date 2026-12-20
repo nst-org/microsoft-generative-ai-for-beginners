@@ -4,6 +4,8 @@
 
 > _(Click the image above to view video of this lesson)_
 
+
+For the exercises below, start with Power Apps for the assignment tracker and Power Automate for the invoice flow. Both exercises use Dataverse tables.
 ## Introduction
 
 Now that we've learned how to build image generating applications, let's talk about low code. Generative AI can be used for a variety of different areas including low code, but what is low code and how can we add AI to it?
