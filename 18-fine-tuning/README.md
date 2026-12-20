@@ -73,7 +73,7 @@ To fine-tune a pre-trained model, you need to have:
 
 ## Fine-Tuning on Microsoft Foundry
 
-[Microsoft Foundry](https://ai.azure.com?WT.mc_id=academic-105485-koreyst) is where you fine-tune, deploy, and manage custom models on Azure today (it brings together what used to be Azure OpenAI Studio and Azure AI Studio). Before you start a job, it helps to understand the choices Foundry gives you - and the best practices the platform recommends. Under the hood, Foundry uses **LoRA (low-rank adaptation)** to fine-tune models efficiently, which keeps training faster and more affordable than retraining every weight.
+[Microsoft Foundry](https://ai.azure.com?WT.mc_id=academic-105485-koreyst) is where you fine-tune, deploy, and manage custom models on Azure today (it brings together what used to be Azure OpenAI Studio and Azure AI Studio). Before you start a job, it helps to understand the choices Foundry gives you - and the best practices the platform recommends. Under the hood, Foundry uses **LoRA (low-rank adaptation)** to fine-tune models efficiently, which keeps training faster and more affordable than retraining every weight. Instead of updating all the model's weights, LoRA trains a small number of additional parameters to adapt the model to a specific task.
 
 ### Step 1: Pick a training technique
 
